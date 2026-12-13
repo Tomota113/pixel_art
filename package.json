@@ -1,0 +1,21 @@
+{
+  "name": "ailes-de-la-liberte",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build:apk": "node scripts/build-apk.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "jsdom": "^26.0.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.11",
+    "vitest": "^3.0.4"
+  }
+}
